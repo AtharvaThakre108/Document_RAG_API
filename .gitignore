@@ -1,0 +1,10 @@
+chroma_db/*
+!chroma_db/.gitkeep
+
+pdfs/*
+!pdfs/.gitkeep
+
+.env
+venv/
+__pycache__/
+*.pyc
