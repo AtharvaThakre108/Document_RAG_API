@@ -6,7 +6,7 @@ load_dotenv()  # reads .env file into environment variables
 # Gemini
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 EMBEDDING_MODEL = "gemini-embedding-001"   # Google's best embedding model
-GENERATION_MODEL = "gemini-1.5-flash"           # fast, cheap, good enough for RAG
+GENERATION_MODEL = "gemini-2.5-flash"           # fast, cheap, good enough for RAG
 
 # Chunking
 CHUNK_SIZE = 1000        # characters per chunk
